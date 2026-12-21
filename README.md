@@ -27,7 +27,7 @@ The project answers three core scouting and tactical questions:
 - **Interceptions per match:** 11.62
 - **Clearances per match:** 18.70
 - **Possession won final 3rd per match:** 5.48
-- **Fouls per match:** 10.27[cite: 11]
+- **Fouls per match:** 10.27
 
 ## Repository Structure
 
@@ -45,7 +45,6 @@ j1-league-champions-profiling-2020-2025/
 ├── slide_03_category_profiles.png
 ├── slide_04_benchmark_vs_league.png
 └── README.md
-```[cite: 1, 2, 3, 4, 5]
 
 ## Pipeline & Methodology
 
@@ -57,16 +56,16 @@ j1-league-champions-profiling-2020-2025/
    - Builds the long league table (`j1_league_team_metrics`) and performs idempotent `TRUNCATE` + `INSERT` loads into `J1_Champions_2020_2025` with explicit zero-filling for BI-ready tables.
 4. **Database Schema & Analytical View (`sql/`)**
    - `01_create_tables.sql`: Creates `dbo.j1_champions_metrics`, `dbo.j1_champions_categories`, and `dbo.j1_league_team_metrics`.
-   - `02_vw_j1_champions_league_comparison.sql`: Exposes `dbo.vw_j1_champions_league_comparison` with league rank, `Rank_label`, mean ratios, percentiles, and standardized Z-scores for Power BI.[cite: 1, 2, 3, 4, 5, 6]
+   - `02_vw_j1_champions_league_comparison.sql`: Exposes `dbo.vw_j1_champions_league_comparison` with league rank, `Rank_label`, mean ratios, percentiles, and standardized Z-scores for Power BI.
 
 ## Report Slides Summary
 
 - **`slide_01_j1_overview.png` — Title & Scope KPIs:** Introduces the 2020–2025 study with headline counts (6 seasons, 22 metrics, 4 unique champions, 5 categories) and the title-winners timeline.
 - **`slide_02_champions_overview.png` — Aligned Z-Score Strengths:** Compares champion deviations against the league average (average aligned Z-score `1.05`), highlighting attacking/final-third dominance and lower reliance on raw tackle volume.
 - **`slide_03_category_profiles.png` — Champion Archetypes (2020–2025):** Contrasts title-winning styles via radar/matrix profiles and KPI callouts—from Kawasaki Frontale's attacking peaks (2020 overall `1.66`) and Vissel Kobe's balance (2024) to Kashima Antlers' less dominant statistical profile (2025 overall `0.29`).
-- **`slide_04_benchmark_vs_league.png` — Average Champion Benchmark:** Summarizes the mean champion profile (`54.50%` possession, `1.95` goals/match, `0.87` conceded/match, `2.75` big chances/match, `5.25` shots on target/match, `27.41` box touches/match, `14.00` tackles/match, `11.62` interceptions/match, `18.70` clearances/match, `5.48` final-third recoveries/match, `10.27` fouls/match) against league averages.[cite: 5, 8, 9, 10, 11]
+- **`slide_04_benchmark_vs_league.png` — Average Champion Benchmark:** Summarizes the mean champion profile (`54.50%` possession, `1.95` goals/match, `0.87` conceded/match, `2.75` big chances/match, `5.25` shots on target/match, `27.41` box touches/match, `14.00` tackles/match, `11.62` interceptions/match, `18.70` clearances/match, `5.48` final-third recoveries/match, `10.27` fouls/match) against league averages.
 
 ## Data Attribution & Notes
 
 - **Source & Usage:** Reference match/season statistics come from FotMob for non-commercial portfolio and analytical demonstration purposes; scraper selectors may require updates if upstream schemas change.
-- **AI Assistance & Verification:** Code and SQL schemas were drafted with AI assistance and manually verified for edge cases, normalization logic, and reporting accuracy.[cite: 1, 2, 3, 4, 5, 8]
+- **AI Assistance & Verification:** Code and SQL schemas were drafted with AI assistance and manually verified for edge cases, normalization logic, and reporting accuracy.
