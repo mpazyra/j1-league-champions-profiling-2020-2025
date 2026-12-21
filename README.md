@@ -8,7 +8,7 @@ End-to-end football analytics & Business Intelligence project profiling J1 Leagu
 
 The project answers three core scouting and tactical questions:
 1. **How do J1 League champions separate themselves from the league average?** (Aligned Z-scores across offensive, defensive, and set-piece metrics).
-2. **Do all champions win in the same way?** (Season-by-season comparison across 5 tactical categories: Attack, Defence, Passing, Discipline, Set pieces).
+2. **Do all champions win in the same way?** (Season-by-season comparison the project's tactical categories).
 3. **What does the average champion profile look like?** (Per-match/per-90 benchmark cards and league comparison charts).
 
 ### Scope & Champions Covered
