@@ -2,6 +2,8 @@
 
 End-to-end football analytics & Business Intelligence project profiling J1 League champions across six seasons (2020–2025) using Python, SQL Server, and Power BI.
 
+> **Personal & portfolio use only.** Independent sports analytics project; no raw source datasets are redistributed in this repository, and the project is not affiliated with, endorsed by, or licensed from third-party data providers.
+
 ## Overview
 
 The project answers three core scouting and tactical questions:
